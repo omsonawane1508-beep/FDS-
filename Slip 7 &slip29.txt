@@ -1,0 +1,7 @@
+Slip 7 &slip29
+Q2) 
+import pandas as p
+from sklearn import preprocessing
+ d = pd.read_csv('D:\\yogita\\Data.csv')
+label_encoder = preprocessing.LabelEncoder()
+ d['purchased']= label_encoder.fit_transform(d['purchased'])
